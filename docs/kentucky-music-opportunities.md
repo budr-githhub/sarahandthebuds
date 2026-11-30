@@ -1,0 +1,42 @@
+# Kentucky music opportunities
+
+Public-source research tracker for Sarah & the Buds (full band) and Sarah & Bud (acoustic duo). First reviewed 2026-11-30. This is a research record, not a booking, grant award, or application. No registration or outreach has been performed. Preserve dated history; update statuses only on evidence. No private information.
+
+## Priority opportunities — 2026-11-30
+
+| Opportunity | Status / deadline | Fit and next step |
+|---|---|---|
+| [Kentucky Music Industry Directory](https://kymusic.ky.gov/about-the-industry-directory/) | Registration advertised as available; no fee/deadline specified on information page; [public directory](https://kymusic.ky.gov/about-the-industry-directory/industry-directory/) says publication follows approved registrations. | Prepare public band and duo profiles. Confirm whether related acts may register separately. Form link is on official page; direct form fields could not be inspected (403). No submission made. |
+| [Lower Town Arts & Music Festival performer application](https://ltamf.com/ltamf-performer-application/) | Open call for May 7–8, 2027 in Paducah; decisions early 2027; no exact deadline, performer fee, or pay confirmed. | Regional performers generally within 300 miles; original music of all genres encouraged. Consider original-focused duo or full-band set; confirm compensation, travel and terms before committing. |
+| [South Arts Arts in Rural Places](https://www.southarts.org/grants-opportunities/arts-rural-places) | Rolling, first-come subject to funds, through April 30, 2027 per [opportunities page](https://www.southarts.org/); at least 60 days before project, which must occur by June 30, 2027. | Eligible rural/small-community 501(c)(3) or governmental presenter (not band as ordinary commercial act) applies to book artist. $500–$3,000, cash 1:1 match; minimum artist fee $1,000; public music performance at least 60 minutes plus community/educational activity, recommended at least 30 minutes. UEI and signed agreement required; no fundraisers. Consider concert + songwriting workshop through willing eligible library/community/municipal partner; no commitment assumed. Program director Nikki Estes 404-874-7244 x816. [FAQ](https://www.southarts.org/faqs-arts-rural-places). |
+| [WoodSongs artist submissions](https://www.woodsongs.com/submissions/) | Ongoing instructions, no fixed deadline; postage/CD preparation, no application fee specified. Volunteer broadcast, not assumed paid. | Original or public-domain songs only; four songs about 3.5 min each if selected. Mail two CDs and brief letter to WoodSongs Old Time Radio Hour, attn: submissions, PO Box 200, Lexington KY 40588. No email pitches. Stronger fit once original recordings ready. |
+| [Lexington Porch Fest](https://smileypete.com/lexingtonporchfest) | 2026 event completed; 2027 performer call not verified. | Official 2026 schedule lists Sarah & the Buds June 6; prioritize repeat participation and monitor organizer for 2027 signups. |
+| [NSAI Lexington chapter](https://www.nashvillesongwriters.com/chapter/lexington-ky) | Chapter lists regular meetups, but displayed dated event news is from 2024; next meeting and fees not verified. | Songwriting feedback, co-writers, community connections. Check current events with chapter before planning attendance. |
+| [Master Musicians Festival](https://mastermusiciansfestival.org/) | July 16–17, 2027; lineup announcement Dec. 17, 2026 at 7:30 p.m. No open performer application verified. | Track announcement and future submissions rather than treat as open booking. |
+
+## Grant and directory watchlist
+
+- [Kentucky Arts Council Performing Artists Directory](https://artscouncil.ky.gov/program/performing-artist-directory/): closed; current roster period July 2026–June 2029. Previous application deadline Oct. 15, 2025 per [announcement](https://artscouncil.ky.gov/performing-artists-directory-applications-are-now-open/); next date not announced. Distinct from new Governor's directory. Requires primarily original/public-domain music, tour readiness, residency and majority KY group membership; cover-led sets ineligible. Prepare two direct video samples (one live audience), photos, EPK and performance/marketing record for future cycle. Program contact Tamara Coffey 502-892-3121.
+- [Kentucky Touring Grant](https://artscouncil.ky.gov/program/kentucky-touring-grant/): FY27 closed March 31, 2026. Up to $5,000 1:1 match for presenters to book PAD artists. No next deadline confirmed; monitor.
+- [LexArts Community Arts Development](https://lexarts.org/community-arts-development-grants/): 2027 cycle closed Aug. 7, 2026 at 11:59 p.m. Individual and organization Fayette County project routes. Next cycle dates not verified. [Individual application information](https://lexarts.org/community-arts-development-project-individual/); staff 859-255-2951. [Artist opportunities](https://lexarts.org/connect/artist-and-industry-opportunities/).
+- [Kentucky Arts Rising](https://artscouncil.ky.gov/program/kentucky-arts-rising/): $1,500 for qualifying small Kentucky arts organizations. [Council homepage](https://artscouncil.ky.gov/) advertises Feb. 15, 2027, but detailed program page still shows closed Feb. 15, 2026 cycle; verify updated guidelines before proceeding. Partner route only where eligible, not a confirmed band grant.
+- [Kentucky Arts Partnership](https://artscouncil.ky.gov/program/kentucky-arts-partnership-grant/): qualifying year-round arts nonprofits with revenue at least $100,000; same homepage/detail date conflict for Feb. 15, 2027. Not a direct band grant.
+- [Picnic with the Pops Community Music Fund](https://www.lexpops.com/pwp-community-music-fund): $5,000–$50,000 for Fayette County nonprofits' 2027 music projects; closed Oct. 15, 2026; award notification by Dec. 15, 2026. Track next call, not an open band grant.
+- [South Arts opportunities](https://www.southarts.org/grants-opportunities): Southern Artist Spotlight presenter grant requires an eligible roster artist; no band roster eligibility established. Emerging Traditional Artists closed Sept. 30, 2026; no direct recording grant confirmed.
+
+## State office / policy watch
+
+- [Office overview](https://kymusic.ky.gov/about-us/) and [executive order overview](https://kymusic.ky.gov/about-us/executive-orders/): office created Sept. 25, 2026; executive director Sebastian Kitchen. Executive Order 2026-640 establishes Music Friendly Community designation and directs development of legislation. Monitor criteria, community enrollment, future funding and partnership opportunities. No active grant or certification application confirmed in this review. Midway/Woodford may be a good community to explore designation with, subject to published criteria.
+- Office overview states SB 324 study findings were due Nov. 1, 2026; no public final report located this review. Monitor release rather than assume its contents.
+- Baseline article: [Walter Tunis, Accelerating Arts As An Economic Driver, Nov. 2, 2026](https://smileypete.com/business/accelerating-arts-as-an-economic-driver/). The directory was a planned networking initiative; the official registration page now provides a concrete route.
+
+## Readiness checklist
+
+- Reuse approved [band and duo introductions](approved-introductions.md), existing public [press kit](https://sarahandthebuds.com/press/) and approved photos.
+- Select distinct performance videos for both acts; select direct links to original-song performances for original-music opportunities. Do not misrepresent cover-heavy repertoire.
+- Maintain a short original-music EPK, public recordings, stage/technical details, and booking contact as owner-approved. Check travel, compensation and availability before agreeing to bookings.
+- Track state directory publication, artist/promoter contacts, 2027 Lexington Porch Fest and nearby festivals, grant cycles, original-song development and opportunities for local community partners.
+
+## Review history
+
+- 2026-11-30: Initial baseline; directory registration advertised, Paducah performer call open, South Arts rural presenter grant open, WoodSongs submissions route documented; closed and speculative programs clearly distinguished. No registration, application, contact or booking performed. Sources checked via public web results; state directory form endpoint inaccessible to direct inspection, no separate form URL verified. Future reviews should confirm live deadlines and changes, preserve this history and avoid redundant commits.
