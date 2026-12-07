@@ -1,6 +1,6 @@
 # Sarah & the Buds — current status
 
-Updated November 13, 2026. Owner: Bud. Implementation: Codex. Published site retained; both Christmas market additions are published and live-verified via PR #37.
+Updated December 7, 2026. Owner: Bud. Implementation: Codex. Published site retained; both Christmas market additions are published and live-verified via PR #37.
 
 ## Friends additions — published and verified, September 17, 2026
 
@@ -19,7 +19,7 @@ Owner: Codex. Bud requested A–Z ordering within Musicians, Venues and Communit
 - Header on every page: About, Music, Shows, Press, Friends, Booking. Footer includes resource links.
 - Homepage: owner-approved inward-facing microphone S&B logo; band-only AI-edited hero; matching 4:5 band/duo portraits; 12 gallery photos without captions.
 - Songbook: 44 homepage artist rows in one disclosure; 146 cover/holiday selections with artist names on `/songbook/`; originals by request only. No specialty songs or named originals.
-- Shows: one calendar source in `src/data/events.json`; ten dates with venue locations, available website/directions links and confirmed act labels: seven full-band shows, Midway Fall Festival solo with Bud as a wandering minstrel, the October 17 collaboration, The Lost Dogs on November 17 and Georgetown Underground’s December 16 Toys for Tots charity event. October 3 removed because it did not take place. Eastern time and automatic Upcoming/Past movement. Back to Music links at top and bottom target `/#songbook`.
+- Shows: one calendar source in `src/data/events.json`; thirteen dates with venue locations, available website/directions links and confirmed act labels: seven full-band shows, Midway Fall Festival solo with Bud as a wandering minstrel, the October 17 collaboration, The Lost Dogs on November 17 and Georgetown Underground’s December 16 Amen House food drive. October 3 removed because it did not take place. Eastern time and automatic Upcoming/Past movement. Back to Music links at top and bottom target `/#songbook`.
 - Press: approved band/duo introductions, copy buttons, four downloadable JPEGs, 16 logo/color variants in SVG/PNG/PDF, favicon assets and ZIPs. All four photos credited to Andrew Von Neida; Bud confirmed promotional-use permission.
 - Friends: seven musicians, five venues, three community friends; each group is alphabetized by displayed name. Zoe Zamora’s Facebook URL supplied by Bud. Personal stories/photos are optional future additions.
 
@@ -104,3 +104,7 @@ PR #37 merged as `471680fd177c5faee7720031ab8ad2d00e467536` after Bud explicitly
 ## November 13 — Goldenrod Guitars
 
 Added Goldenrod Guitars to Community friends using the website supplied by Bud. Alphabetical placement is preserved; no description was added.
+
+## December 7 — Georgetown Underground food-drive correction
+
+Owner: Codex. Base: `2944caf`. Branch: `fix/georgetown-amen-house`. Bud supplied updated flyers and messages confirming December 16, 6–8 PM, Christmas with Sarah & the Buds at Georgetown Underground, collecting food for Amen House. Replaced Toys for Tots wording, included requested items and verified the official donation page. Existing date/time, full-band act and venue retained; all other events unchanged. Optional `donationUrl` is editable in Pages CMS, validated, included in calendar reports, and displayed in Upcoming and Past. No Amen House logo used and no proceeds/tip donation commitment inferred. Six-page build, three calendar tests, rendered donation-link/content checks and preservation of the other 12 events passed. Deployment pending. Earlier October Toys for Tots notes are historical and superseded by this correction.
