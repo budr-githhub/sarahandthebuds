@@ -615,3 +615,14 @@ booksarahandbud@gmail.com
 Bud’s radio show and solo work at Plan & Adapt →
 
 Shared footer: “Manage shows” links to https://app.pagescms.org/.
+
+## December 16, 2026 — Georgetown Underground (corrected December 7)
+
+Christmas with Sarah & the Buds — Georgetown Underground
+Wednesday, December 16, 2026 · 6–8 PM Eastern · Full band
+
+We are collecting canned food donations for Amen House. If you can, bring a can or two and spread some holiday cheer. Most wanted: peanut butter, cereal, mac and cheese bowls, pasta bowls, fruit cups, and Pop-Tarts. Can’t make it? You can also donate online to Amen House.
+
+Donate online ↗ https://www.amenhouse.org/donate
+
+This replaces the former Toys for Tots description. No claim that band tips or proceeds are donated; that was only discussed, not confirmed.

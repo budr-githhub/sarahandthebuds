@@ -174,6 +174,16 @@
           "name": "location",
           "label": "Additional location detail",
           "type": "string"
+        },
+        {
+          "name": "donationUrl",
+          "label": "Donation link (optional)",
+          "type": "string",
+          "description": "Official donation page for a benefit or food drive. Use a complete https:// URL.",
+          "pattern": {
+            "regex": "^https?://.+",
+            "message": "Use a complete https:// URL, or leave blank."
+          }
         }
       ]
     },

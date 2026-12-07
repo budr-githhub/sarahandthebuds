@@ -114,11 +114,12 @@
     "start": "2026-12-16",
     "startTime": "18:00",
     "endTime": "20:00",
-    "name": "Georgetown Underground",
+    "name": "Christmas with Sarah & the Buds — Georgetown Underground",
     "venueId": "georgetown-underground",
     "act": "full-band",
     "status": "published",
-    "notes": "Toys for Tots charity event."
+    "notes": "We are collecting canned food donations for Amen House. If you can, bring a can or two and spread some holiday cheer. Most wanted: peanut butter, cereal, mac and cheese bowls, pasta bowls, fruit cups, and Pop-Tarts. Can’t make it? You can also donate online to Amen House.",
+    "donationUrl": "https://www.amenhouse.org/donate"
   },
   {
     "start": "2027-03-21",
