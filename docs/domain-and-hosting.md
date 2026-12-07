@@ -87,3 +87,7 @@ PR #37 merged as `471680fd177c5faee7720031ab8ad2d00e467536` after Bud explicitly
 ## December 7, 2026 — Amen House correction published
 
 PR #42, commit `5d10aed83cc1f2d82c9d15dbdd1ebe893ba0dc4d`, corrects the December 16 Georgetown Underground show to Christmas with Sarah & the Buds, collecting food for Amen House. This supersedes the October Toys for Tots description. Cloudflare and calendar workflow succeeded. Live Shows HTML verified Amen House, its donation link and removal of the old wording. Date/time and all 12 other events preserved. Six-page build and three calendar tests passed; browser visual QA was not performed.
+
+## December 7 — holiday community events published
+
+PR #44 (`c69dff46460284cb3a83d66e5d1972f8ccdfedc1`) adds the December 13 library sing-along and December 20 Wildside Songwriters Christmas. Live Shows HTML confirmed both listings. Six-page build, three calendar tests and preservation of all prior records passed. No browser visual QA performed. Fifteen calendar records.
