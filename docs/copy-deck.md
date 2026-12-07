@@ -626,3 +626,26 @@ We are collecting canned food donations for Amen House. If you can, bring a can 
 Donate online ↗ https://www.amenhouse.org/donate
 
 This replaces the former Toys for Tots description. No claim that band tips or proceeds are donated; that was only discussed, not confirmed.
+
+## December 2026 community performances
+
+### Holiday Sing-Along with Bud Ratliff — Midway Branch Library
+Sunday, December 13, 2026 · 2–2:30 PM Eastern · Bud solo
+400 Northside Drive, Midway, KY 40347
+Free · No registration required
+
+Join Bud for a family-friendly Christmas sing-along during the library’s Holiday Open House. Bud’s performance begins around 2 PM; the open house runs 1–4 PM, with refreshments, crafts and a visit from Santa.
+
+Event details: https://tockify.com/woodfordlibrary/detail/4857/1797184800000
+
+### Songwriters Christmas — Wildside Winery
+Sunday, December 20, 2026 · 2–5 PM Eastern
+5500 Troy Pike, Versailles, KY 40383
+Free · No registration required
+
+Reb Butler, Mela B, Bryce Ernest Taylor, Mo Bell, Jason Kyle Smith, Bud Ratliff, Nate Jones & Zoe Zamora
+
+Celebrate the season with songs from a gathering of local songwriters, featuring Bud Ratliff. The event runs 2–5 PM; individual set times are not listed.
+
+Venue website: https://www.wildsidewinery.com/
+No dedicated official event link found December 7; do not invent one.

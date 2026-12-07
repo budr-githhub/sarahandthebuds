@@ -283,3 +283,11 @@ PR #37 merged as `471680fd177c5faee7720031ab8ad2d00e467536` after Bud explicitly
 **Alternatives:** Publishing the Amen House logo or promising donated tips/proceeds; not chosen because the supplied discussion leaves these unconfirmed.
 
 **Impact:** Only the December 16 event content changes. Add an optional donation URL field supported by Pages CMS, validation, reports and both calendar sections. The venue website remains separate.
+
+## December 7, 2026 — two approved holiday appearances
+
+**Decision:** Publish the December 13 Midway Branch Library holiday sing-along (Bud solo, approximately 2–2:30 PM) and December 20 Wildside Songwriters Christmas (2–5 PM event window, flyer lineup). Bud approved wording and confirmed free admission/no registration.
+
+**Reason:** Owner email confirms the library performance slot versus the broader 1–4 PM open house. Wildside flyer confirms the event window, not Bud’s individual slot.
+
+**Impact:** Add two records and the verified library venue/CMS fields; preserve prior events. Use the public library event link; keep Wildside’s venue link until its dedicated page exists. Private messages and compensation arrangements remain private. A one-time next-afternoon listing check is scheduled.

@@ -53,5 +53,12 @@
     "address": null,
     "url": "https://www.kenwicktable.com/",
     "source": "https://www.kenwicktable.com/"
+  },
+  "midway-library": {
+    "name": "Midway Branch Library",
+    "city": "Midway, KY",
+    "address": "400 Northside Drive, Midway, KY 40347",
+    "url": "https://www.woodfordcountylibrary.org/",
+    "source": "https://www.woodfordcountylibrary.org/about-us/locations-and-hours"
   }
 }
