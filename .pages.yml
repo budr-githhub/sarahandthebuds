@@ -115,6 +115,10 @@
               {
                 "name": "shaker-village",
                 "label": "Shaker Village of Pleasant Hill"
+              },
+              {
+                "name": "midway-library",
+                "label": "Midway Branch Library"
               }
             ]
           }
@@ -396,6 +400,45 @@
         {
           "name": "shaker-village",
           "label": "Shaker Village of Pleasant Hill",
+          "type": "object",
+          "fields": [
+            {
+              "name": "name",
+              "label": "Venue name",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "city",
+              "label": "City, state",
+              "type": "string",
+              "required": true
+            },
+            {
+              "name": "address",
+              "label": "Street address (optional)",
+              "type": "string"
+            },
+            {
+              "name": "url",
+              "label": "Venue website",
+              "type": "string",
+              "pattern": {
+                "regex": "^https?://.+",
+                "message": "Use a complete https:// URL, or leave blank."
+              }
+            },
+            {
+              "name": "source",
+              "label": "Verification source URL",
+              "type": "string",
+              "description": "Optional source used to verify this venue."
+            }
+          ]
+        },
+        {
+          "name": "midway-library",
+          "label": "Midway Branch Library",
           "type": "object",
           "fields": [
             {
