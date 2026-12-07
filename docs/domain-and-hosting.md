@@ -83,3 +83,7 @@ Added the confirmed Toys for Tots charity note to the existing December 16, 2026
 ## November 7, 2026 — Christmas markets published
 
 PR #37 merged as `471680fd177c5faee7720031ab8ad2d00e467536` after Bud explicitly approved merging and publishing both listings. Cloudflare reported “Deployed successfully” and the calendar-report workflow passed. Live HTTP checks of https://sarahandthebuds.com/shows/ verified both Upcoming cards: November 14, noon–2 PM Eastern, Sarah & Leo at Shaker Village, with the official event link; December 4, 7–9 PM Eastern, Sarah & the Buds in Downtown Midway, KY. Twelve total records; the original ten event records and existing venue fields are preserved. Six-page build, three calendar tests, rendered metadata and whitespace checks passed. Browser visual QA was not performed. This supersedes the pending/blocked release status above.
+
+## December 7, 2026 — Amen House correction published
+
+PR #42, commit `5d10aed83cc1f2d82c9d15dbdd1ebe893ba0dc4d`, corrects the December 16 Georgetown Underground show to Christmas with Sarah & the Buds, collecting food for Amen House. This supersedes the October Toys for Tots description. Cloudflare and calendar workflow succeeded. Live Shows HTML verified Amen House, its donation link and removal of the old wording. Date/time and all 12 other events preserved. Six-page build and three calendar tests passed; browser visual QA was not performed.
