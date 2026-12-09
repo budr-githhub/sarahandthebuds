@@ -27,6 +27,17 @@ interface EventItem {
 const actNames = {"full-band":"Sarah & the Buds",duo:"Sarah & Bud",solo:"Bud Ratliff"};
 const venueFor = (e: EventItem) => venues[e.venueId as keyof typeof venues];
 
+// Promotional portraits, not photographs of these future events.
+// Never imply that the full band appears at a solo or collaboration booking.
+const photoFor = (e: EventItem) => e.act === "full-band" ? {
+  src: e.venueId === "georgetown-underground"
+    ? "/images/music/sarah-and-the-buds-georgetown-underground-portrait.webp"
+    : "/images/music/sarah-and-the-buds-performing-in-wine-barrel-room.webp",
+  alt: e.venueId === "georgetown-underground"
+    ? "Promotional portrait of Sarah & the Buds at Georgetown Underground"
+    : "Sarah & the Buds performing together in a wine-barrel room",
+} : null;
+
 // Single maintained calendar; preserve unknown optional fields.
 const events = (eventData as EventItem[]).filter(e => e.status !== "draft");
 
@@ -143,10 +154,14 @@ const eventSchema = upcoming.map((e) => ({
         {
           upcoming.map((e) => (
             <li
-              class="event-card"
+              class:list={["event-card", {"event-card--illustrated": photoFor(e)}]}
               data-event-end={effectiveEnd(e)}
               data-event-name={e.name}
             >
+              {photoFor(e) && (
+                <img class="event-photo" src={photoFor(e)!.src} alt={photoFor(e)!.alt}
+                  width="600" height="450" loading="lazy" decoding="async" />
+              )}
               <div class="event-date">
                 <time datetime={toISOWithOffset(e.start, e.startTime ?? "00:00")}>
                   {formatDate(e.start)}
@@ -290,12 +305,21 @@ const eventSchema = upcoming.map((e) => ({
 <style>
   .event-list { list-style: none; padding: 0; margin: 0 0 var(--space-4); }
   .event-card { display: grid; grid-template-columns: minmax(150px, 1fr) 2fr; gap: var(--space-3); padding: var(--space-4); margin-block: var(--space-3); border: 1px solid var(--color-muted); border-radius: 8px; }
+  .event-card--illustrated { grid-template-columns: minmax(160px, 0.8fr) minmax(0, 1.6fr); gap: var(--space-2) var(--space-3); align-items: start; }
+  .event-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 25%; border-radius: 6px; grid-row: span 2; }
+  .event-card--illustrated .event-date, .event-card--illustrated .event-details { grid-column: 2; min-width: 0; }
+  /* Keep the archive compact, including cards moved there by the client clock. */
+  .event-card--past .event-photo { display: none; }
+  .event-card--past.event-card--illustrated { grid-template-columns: minmax(150px, 1fr) 2fr; }
+  .event-card--past.event-card--illustrated .event-date { grid-column: 1; }
   .event-date { font-family: inherit; font-weight: 600; text-transform: uppercase; font-size: 1.15rem; }
   .event-venue { font-weight: 700; }
   .event-time, .event-location { font-size: var(--text-small); }
   .event-card--past { border-style: dashed; }
   .placeholder-note { font-style: italic; }
   @media (max-width: 640px) {
-    .event-card { grid-template-columns: 1fr; gap: 4px; padding: var(--space-3); }
+    .event-card, .event-card--past.event-card--illustrated { grid-template-columns: 1fr; gap: 8px; padding: var(--space-3); }
+    .event-card--illustrated .event-date, .event-card--illustrated .event-details { grid-column: 1; }
+    .event-photo { grid-row: auto; margin-bottom: var(--space-2); }
   }
 </style>
