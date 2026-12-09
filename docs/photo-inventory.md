@@ -24,4 +24,9 @@ See [press inventory](press-friends-brand.md) for formats and maintenance. Intro
 
 ## Shows photography — December 9, 2026
 
-Upcoming full-band cards reuse the approved Andrew Von Neida Georgetown portrait (Georgetown bookings) and wine-barrel performance WebP (other full-band bookings). Natural color, 4:3 thumbnail frames with faces prioritized, descriptive alt text, lazy loading, no captions or overlays. These are promotional photos, not images of future events. Solo/collaboration cards remain text-only; archive cards remain compact, including client-side rollover. No generated images or new photo assets. Selection lives in `photoFor` in `src/pages/shows.astro`.
+Upcoming full-band cards reuse the approved Andrew Von Neida Georgetown portrait (Georgetown bookings) and wine-barrel performance WebP (other full-band bookings). Natural color, 4:3 thumbnail frames with faces prioritized, descriptive alt text, lazy loading, no captions or overlays. These are promotional photos, not images of future events. Other solo/collaboration cards remain text-only; archive cards remain compact, including client-side rollover. No generated images or new photo assets. Selection lives in `photoFor` in `src/pages/shows.astro`.
+
+
+## Midway holiday artwork — December 9, 2026
+
+The December 13 Midway library sing-along uses `public/images/events/midway-santa-water-tower.png`, extracted unchanged from Bud’s supplied holiday handout (2172 × 724). Preserve its complete 3:1 proportions in a full-width row above the event details; no cropping, captions or overlays. Alt text: “Santa and his reindeer circling the Midway water tower”. This is owner-approved event artwork, not an Andrew Von Neida press photograph. Other event imagery and all calendar data are unchanged; past listings remain compact.

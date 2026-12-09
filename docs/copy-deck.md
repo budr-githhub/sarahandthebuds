@@ -659,4 +659,9 @@ Rescheduled from December 12 to December 19 due to high winds. Live music with S
 
 ## Shows imagery — December 9
 
-Upcoming full-band listings include promotional band photos without visible captions. Dates, event copy and booking links are unchanged; solo/collaboration listings and the past archive remain text-only.
+Upcoming full-band listings include promotional band photos without visible captions. Dates, event copy and booking links are unchanged; other solo/collaboration listings and the past archive remain text-only.
+
+
+## Midway holiday artwork — December 9, 2026
+
+The December 13 Midway library sing-along uses `public/images/events/midway-santa-water-tower.png`, extracted unchanged from Bud’s supplied holiday handout (2172 × 724). Preserve its complete 3:1 proportions in a full-width row above the event details; no cropping, captions or overlays. Alt text: “Santa and his reindeer circling the Midway water tower”. This is owner-approved event artwork, not an Andrew Von Neida press photograph. Other event imagery and all calendar data are unchanged; past listings remain compact.

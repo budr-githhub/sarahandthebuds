@@ -316,3 +316,16 @@ PR #37 merged as `471680fd177c5faee7720031ab8ad2d00e467536` after Bud explicitly
 **Alternatives considered:** Generated seasonal art and generic full-band photos on solo/collaboration events were omitted in favor of authentic performer photos.
 
 **Impact:** No new assets, dependencies, captions or calendar changes; past listings stay compact.
+
+
+## Midway library holiday artwork
+
+**Date:** 2026-12-09
+
+**Decision:** Use the original Santa water-tower illustration extracted from Bud’s supplied Midway holiday handout on the December 13 library card.
+
+**Reason:** Bud explicitly requested this artwork and publication, preserving its wide proportions.
+
+**Alternatives considered:** A 4:3 thumbnail would crop the illustration; use a full-width 3:1 row instead.
+
+**Impact:** One new PNG and event-specific presentation; no date, time, performer, or calendar changes. The original PDF and lyrics are not published. Past cards remain compact.
