@@ -655,3 +655,8 @@ No dedicated official event link found December 7; do not invent one.
 December 19, 2026, 4–7 PM Eastern — Christmas Balloon Glow — Wildside Winery — Sarah & the Buds (full band).
 
 Rescheduled from December 12 to December 19 due to high winds. Live music with Sarah & the Buds. When the sun goes down, the balloons light up.
+
+
+## Shows imagery — December 9
+
+Upcoming full-band listings include promotional band photos without visible captions. Dates, event copy and booking links are unchanged; solo/collaboration listings and the past archive remain text-only.

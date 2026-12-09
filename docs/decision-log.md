@@ -303,3 +303,16 @@ PR #37 merged as `471680fd177c5faee7720031ab8ad2d00e467536` after Bud explicitly
 **Alternatives considered:** Keeping a duplicate December 12 listing would suggest two performances.
 
 **Impact:** Fifteen event records retained; all other shows unchanged. Supersedes the original December 12 date in historical records.
+
+
+## Add restrained Shows photography
+
+**Date:** 2026-12-09
+
+**Decision:** Reuse approved natural band photography in upcoming full-band listings, with small desktop thumbnails and stacked mobile images.
+
+**Reason:** Bud requested fitting, tasteful show images.
+
+**Alternatives considered:** Generated seasonal art and generic full-band photos on solo/collaboration events were omitted in favor of authentic performer photos.
+
+**Impact:** No new assets, dependencies, captions or calendar changes; past listings stay compact.

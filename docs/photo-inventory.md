@@ -20,3 +20,8 @@ Four JPEGs in `public/downloads/photos/`: original barn group portrait, photo 10
 **Photographer for all four: Andrew Von Neida.** Bud confirmed promotional-use permission. Attribution and permission guidance appear on `/press/`, in photo metadata and both downloadable ZIP read-mes. This confirmation applies to these four press photos, not automatically to every historical gallery image.
 
 See [press inventory](press-friends-brand.md) for formats and maintenance. Introductions are approved and published; Sarah will choose the featured video.
+
+
+## Shows photography — December 9, 2026
+
+Upcoming full-band cards reuse the approved Andrew Von Neida Georgetown portrait (Georgetown bookings) and wine-barrel performance WebP (other full-band bookings). Natural color, 4:3 thumbnail frames with faces prioritized, descriptive alt text, lazy loading, no captions or overlays. These are promotional photos, not images of future events. Solo/collaboration cards remain text-only; archive cards remain compact, including client-side rollover. No generated images or new photo assets. Selection lives in `photoFor` in `src/pages/shows.astro`.
