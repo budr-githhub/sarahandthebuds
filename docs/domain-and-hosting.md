@@ -91,3 +91,7 @@ PR #42, commit `5d10aed83cc1f2d82c9d15dbdd1ebe893ba0dc4d`, corrects the December
 ## December 7 — holiday community events published
 
 PR #44 (`c69dff46460284cb3a83d66e5d1972f8ccdfedc1`) adds the December 13 library sing-along and December 20 Wildside Songwriters Christmas. Live Shows HTML confirmed both listings. Six-page build, three calendar tests and preservation of all prior records passed. No browser visual QA performed. Fifteen calendar records.
+
+## December 9 — Wildside reschedule published
+
+PR #46 (`a786c537ea0fe9d278e25a0e635a9850611a5c93`) moves Christmas Balloon Glow to December 19, 2026, 4–7 PM Eastern. Cloudflare Pages and the calendar workflow succeeded. Live https://sarahandthebuds.com/shows/ HTML verified the new date and weather-reschedule notice, with no December 12 timestamp. All 14 other events preserved. Six-page build and three calendar tests passed. No visual browser QA; no layout changes.

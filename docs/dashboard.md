@@ -1,6 +1,6 @@
 # Sarah & the Buds — current status
 
-Updated December 9, 2026. Owner: Bud. Implementation: Codex. Latest work: Wildside Christmas Balloon Glow rescheduled to December 19; publication verification pending.
+Updated December 9, 2026. Owner: Bud. Implementation: Codex. Wildside Christmas Balloon Glow rescheduled to December 19; published and live-verified through PR #46.
 
 ## Friends additions — published and verified, September 17, 2026
 
@@ -115,4 +115,4 @@ Owner: Codex. Base: `4d9aa06`. Branch: `feat/december-community-shows`. Bud appr
 
 ## December 9 — Wildside weather reschedule
 
-Owner: Codex. Branch: `fix/wildside-december-19`. Bud confirmed the Christmas Balloon Glow moves from Saturday December 12 to Saturday December 19 due to high winds. Preserve 4–7 PM Eastern, Wildside Winery and Sarah & the Buds full band. Add a public rescheduling note and retain all other events. Publication verification pending. Earlier December 12 references in dated release history are superseded.
+Owner: Codex. Branch: `fix/wildside-december-19`. Bud confirmed the Christmas Balloon Glow moves from Saturday December 12 to Saturday December 19 due to high winds. Preserve 4–7 PM Eastern, Wildside Winery and Sarah & the Buds full band. Add a public rescheduling note and retain all other events. Published via PR #46 at `a786c537ea0fe9d278e25a0e635a9850611a5c93`. Six-page build, three calendar tests, generated notice/date checks and preservation of all 14 other events passed. Cloudflare and calendar workflow succeeded. Live Shows HTML confirms December 19 and the high-winds notice, with no December 12 timestamp. Browser visual QA was not performed. Earlier December 12 references in dated release history are superseded.
