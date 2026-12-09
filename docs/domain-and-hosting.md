@@ -104,3 +104,8 @@ PR #48 (`121dfeecd121a5acc616846d4bb941e2a3ddc68b`) adds three upcoming full-ban
 ## December 9 — Midway library artwork published
 
 PR #50 (`06faeb77fbe79201159fc26cb56c719593cbc0bb`) adds Bud’s supplied Santa water-tower illustration to the December 13 library card. Cloudflare Pages completed successfully; live Shows HTML verified the image path. Desktop and 390px browser checks confirmed loaded artwork, full 3:1 proportions and no mobile overflow. Six-page build and 15-record calendar validation passed. Calendar data unchanged.
+
+
+## December 9 — Songwriters Christmas artwork published
+
+PR #52 (`59c17d34b67cd4d01aad5a0b8fd9240937a6bdf0`) adds the verified December 20 venue poster. Cloudflare succeeded; live Shows HTML and byte-identical PNG verified. Six-page build, 15-record validation and desktop/390px checks passed; complete square poster, no mobile overflow. Balloon Glow retains its band photo because the available official graphic still says December 12. Facebook events were inaccessible; official Wildside website used as the poster source. Calendar data unchanged.
