@@ -101,16 +101,6 @@
     "status": "published"
   },
   {
-    "start": "2026-12-12",
-    "startTime": "16:00",
-    "endTime": "19:00",
-    "name": "Christmas Balloon Glow — Wildside Winery",
-    "venueId": "wildside",
-    "act": "full-band",
-    "notes": "Live music with Sarah & the Buds. When the sun goes down, the balloons light up.",
-    "status": "published"
-  },
-  {
     "start": "2026-12-13",
     "startTime": "14:00",
     "endTime": "14:30",
@@ -132,6 +122,16 @@
     "status": "published",
     "notes": "We are collecting canned food donations for Amen House. If you can, bring a can or two and spread some holiday cheer. Most wanted: peanut butter, cereal, mac and cheese bowls, pasta bowls, fruit cups, and Pop-Tarts. Can’t make it? You can also donate online to Amen House.",
     "donationUrl": "https://www.amenhouse.org/donate"
+  },
+  {
+    "start": "2026-12-19",
+    "startTime": "16:00",
+    "endTime": "19:00",
+    "name": "Christmas Balloon Glow — Wildside Winery",
+    "venueId": "wildside",
+    "act": "full-band",
+    "notes": "Rescheduled from December 12 to December 19 due to high winds. Live music with Sarah & the Buds. When the sun goes down, the balloons light up.",
+    "status": "published"
   },
   {
     "start": "2026-12-20",

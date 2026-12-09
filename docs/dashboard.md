@@ -1,6 +1,6 @@
 # Sarah & the Buds — current status
 
-Updated December 7, 2026. Owner: Bud. Implementation: Codex. Published site retained; both Christmas market additions are published and live-verified via PR #37.
+Updated December 9, 2026. Owner: Bud. Implementation: Codex. Latest work: Wildside Christmas Balloon Glow rescheduled to December 19; publication verification pending.
 
 ## Friends additions — published and verified, September 17, 2026
 
@@ -112,3 +112,7 @@ Owner: Codex. Base: `2944caf`. Branch: `fix/georgetown-amen-house`. Bud supplied
 ## December 7 — library sing-along and Songwriters Christmas
 
 Owner: Codex. Base: `4d9aa06`. Branch: `feat/december-community-shows`. Bud approved publishing both events: December 13 library sing-along, approximately 2–2:30 PM (open house 1–4 PM), and December 20 Wildside Songwriters Christmas, 2–5 PM, with flyer lineup. Both free with no registration. Public library calendar link and verified branch address included; Wildside retains its venue link pending an official event page. Private emails/screenshots are evidence only, not published assets; omit payment and internal planning discussion. Add Midway Library to CMS venue selection and editor. All 13 prior events retained. Six-page build, three calendar tests, generated-content and original-event preservation checks passed. Published through PR #44 at `c69dff46460284cb3a83d66e5d1972f8ccdfedc1`; live HTML confirms both event listings. One-time Wildside listing check scheduled in this chat for December 8 at 3 PM Eastern. Meta Muse is a separate Meta agent. Official connector research and a public-facts handoff brief are in [Meta Muse social handoff](meta-muse-social-handoff.md); no direct integration or social publication performed.
+
+## December 9 — Wildside weather reschedule
+
+Owner: Codex. Branch: `fix/wildside-december-19`. Bud confirmed the Christmas Balloon Glow moves from Saturday December 12 to Saturday December 19 due to high winds. Preserve 4–7 PM Eastern, Wildside Winery and Sarah & the Buds full band. Add a public rescheduling note and retain all other events. Publication verification pending. Earlier December 12 references in dated release history are superseded.
