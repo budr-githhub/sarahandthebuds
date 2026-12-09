@@ -120,4 +120,4 @@ Owner: Codex. Branch: `fix/wildside-december-19`. Bud confirmed the Christmas Ba
 
 ## December 9 — Shows photography
 
-Owner: Codex. Branch: `feat/show-photography`; base `a4e5a54`. Add existing approved natural photography to upcoming full-band cards, with Georgetown-specific portrait and winery performance photo. Keep solo/collaboration and past listings text-only. No calendar data changes. Six-page build passed; browser verified desktop and 390px layouts, all three photos loaded, no mobile horizontal overflow and intact faces. Publication verification pending.
+Owner: Codex. Branch: `feat/show-photography`; base `a4e5a54`. Add existing approved natural photography to upcoming full-band cards, with Georgetown-specific portrait and winery performance photo. Keep solo/collaboration and past listings text-only. No calendar data changes. Six-page build passed; browser verified desktop and 390px layouts, all three photos loaded, no mobile horizontal overflow and intact faces. Published through PR #48 at `121dfeecd121a5acc616846d4bb941e2a3ddc68b`. Cloudflare succeeded; live Shows HTML verified all three event images on December 9.
