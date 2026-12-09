@@ -121,3 +121,8 @@ Owner: Codex. Branch: `fix/wildside-december-19`. Bud confirmed the Christmas Ba
 ## December 9 — Shows photography
 
 Owner: Codex. Branch: `feat/show-photography`; base `a4e5a54`. Add existing approved natural photography to upcoming full-band cards, with Georgetown-specific portrait and winery performance photo. Keep solo/collaboration and past listings text-only. No calendar data changes. Six-page build passed; browser verified desktop and 390px layouts, all three photos loaded, no mobile horizontal overflow and intact faces. Published through PR #48 at `121dfeecd121a5acc616846d4bb941e2a3ddc68b`. Cloudflare succeeded; live Shows HTML verified all three event images on December 9.
+
+
+## December 9 — Midway library artwork
+
+Owner: Codex. Branch: `feat/midway-holiday-art`; base `9943e16`. Bud authorized publication of the supplied Santa water-tower illustration on the December 13 library card. Full-width 3:1 artwork preserves Santa, tower and reindeer. Calendar data unchanged. Six-page build and calendar validation (15 records) passed. Browser checked desktop and 390px mobile; artwork loads at 2172 × 724, renders at 324 × 108 on mobile, uses contain with no horizontal overflow. Publication pending.
