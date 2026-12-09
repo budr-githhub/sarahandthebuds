@@ -291,3 +291,15 @@ PR #37 merged as `471680fd177c5faee7720031ab8ad2d00e467536` after Bud explicitly
 **Reason:** Owner email confirms the library performance slot versus the broader 1–4 PM open house. Wildside flyer confirms the event window, not Bud’s individual slot.
 
 **Impact:** Add two records and the verified library venue/CMS fields; preserve prior events. Use the public library event link; keep Wildside’s venue link until its dedicated page exists. Private messages and compensation arrangements remain private. A one-time next-afternoon listing check is scheduled.
+
+## Wildside Christmas Balloon Glow weather reschedule
+
+**Date:** 2026-12-09
+
+**Decision:** Move the existing December 12 show to December 19, retaining 4–7 PM Eastern, venue and full-band act. Add a visible high-winds rescheduling note.
+
+**Reason:** Bud confirmed the weather-related postponement and unchanged time/place.
+
+**Alternatives considered:** Keeping a duplicate December 12 listing would suggest two performances.
+
+**Impact:** Fifteen event records retained; all other shows unchanged. Supersedes the original December 12 date in historical records.
