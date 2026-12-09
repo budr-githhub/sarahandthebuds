@@ -95,3 +95,7 @@ PR #44 (`c69dff46460284cb3a83d66e5d1972f8ccdfedc1`) adds the December 13 library
 ## December 9 — Wildside reschedule published
 
 PR #46 (`a786c537ea0fe9d278e25a0e635a9850611a5c93`) moves Christmas Balloon Glow to December 19, 2026, 4–7 PM Eastern. Cloudflare Pages and the calendar workflow succeeded. Live https://sarahandthebuds.com/shows/ HTML verified the new date and weather-reschedule notice, with no December 12 timestamp. All 14 other events preserved. Six-page build and three calendar tests passed. No visual browser QA; no layout changes.
+
+## December 9 — Shows photography published
+
+PR #48 (`121dfeecd121a5acc616846d4bb941e2a3ddc68b`) adds three upcoming full-band thumbnails using existing approved photos. Cloudflare succeeded and live Shows HTML verified three event images. Local desktop and 390px browser checks confirmed loaded photos, intact faces and no mobile overflow. Six-page build passed; calendar data unchanged.
