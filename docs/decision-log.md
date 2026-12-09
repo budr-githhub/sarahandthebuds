@@ -329,3 +329,14 @@ PR #37 merged as `471680fd177c5faee7720031ab8ad2d00e467536` after Bud explicitly
 **Alternatives considered:** A 4:3 thumbnail would crop the illustration; use a full-width 3:1 row instead.
 
 **Impact:** One new PNG and event-specific presentation; no date, time, performer, or calendar changes. The original PDF and lyrics are not published. Past cards remain compact.
+
+
+## December 9, 2026 — Wildside poster selection
+
+**Decision:** Add the verified December 20 Songwriters Christmas poster; retain the existing Balloon Glow photo because its available official artwork still says December 12.
+
+**Reason:** Bud requested checking both graphics and using Balloon Glow artwork only with the corrected December 19 date. Facebook events were unavailable; Wildside’s official website supplied the verified Songwriters poster.
+
+**Alternatives considered:** Editing the outdated Balloon Glow date was outside the conditional request. Cropping Songwriters artwork would lose event text.
+
+**Impact:** One venue poster displayed completely at 1:1; no calendar or other event changes. Source and access limitation recorded in the photo inventory.

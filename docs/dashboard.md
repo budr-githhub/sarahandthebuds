@@ -126,3 +126,12 @@ Owner: Codex. Branch: `feat/show-photography`; base `a4e5a54`. Add existing appr
 ## December 9 — Midway library artwork
 
 Owner: Codex. Branch: `feat/midway-holiday-art`; base `9943e16`. Bud authorized publication of the supplied Santa water-tower illustration on the December 13 library card. Full-width 3:1 artwork preserves Santa, tower and reindeer. Calendar data unchanged. Six-page build and calendar validation (15 records) passed. Browser checked desktop and 390px mobile; artwork loads at 2172 × 724, renders at 324 × 108 on mobile, uses contain with no horizontal overflow. Published through PR #50 at `06faeb77fbe79201159fc26cb56c719593cbc0bb`. Cloudflare succeeded; live Shows HTML verified the event artwork on December 9, 2026.
+
+
+## December 9 — Wildside event artwork
+
+Songwriters Christmas on December 20 uses the original 1080 × 1080 poster from [Wildside’s official event page](https://www.wildsidewinery.com/event-details/songwriters-christmas-at-wildside-winery), stored at `public/images/events/wildside-songwriters-christmas.png`. Display the entire square, centered up to 420px wide, with no cropping or caption. Its printed Sunday, December 20, 2–5 PM agrees with the booking. The poster spells Mella B; retain Bud’s approved Mela B spelling in event text. The poster is venue artwork, not an Andrew Von Neida photograph.
+
+Balloon Glow check: the official [events page](https://www.wildsidewinery.com/wildside-events-1) and its graphic still show December 12. Do not use that outdated poster for the confirmed December 19 show; retain its band photo and rescheduling notice. The supplied Facebook events URL returned “This content isn’t available right now”, so no Facebook-specific version was verified. No calendar data changed.
+
+Owner: Codex. Branch: `feat/songwriters-christmas-art`; base `56a0868`. Six-page build and 15-record validation passed. Desktop/390px browser checks: poster loaded at 1080 × 1080, displayed at 420 × 420 / 324 × 324, contain, no mobile overflow. Publication pending.

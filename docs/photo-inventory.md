@@ -30,3 +30,10 @@ Upcoming full-band cards reuse the approved Andrew Von Neida Georgetown portrait
 ## Midway holiday artwork — December 9, 2026
 
 The December 13 Midway library sing-along uses `public/images/events/midway-santa-water-tower.png`, extracted unchanged from Bud’s supplied holiday handout (2172 × 724). Preserve its complete 3:1 proportions in a full-width row above the event details; no cropping, captions or overlays. Alt text: “Santa and his reindeer circling the Midway water tower”. This is owner-approved event artwork, not an Andrew Von Neida press photograph. Other event imagery and all calendar data are unchanged; past listings remain compact.
+
+
+## December 9 — Wildside event artwork
+
+Songwriters Christmas on December 20 uses the original 1080 × 1080 poster from [Wildside’s official event page](https://www.wildsidewinery.com/event-details/songwriters-christmas-at-wildside-winery), stored at `public/images/events/wildside-songwriters-christmas.png`. Display the entire square, centered up to 420px wide, with no cropping or caption. Its printed Sunday, December 20, 2–5 PM agrees with the booking. The poster spells Mella B; retain Bud’s approved Mela B spelling in event text. The poster is venue artwork, not an Andrew Von Neida photograph.
+
+Balloon Glow check: the official [events page](https://www.wildsidewinery.com/wildside-events-1) and its graphic still show December 12. Do not use that outdated poster for the confirmed December 19 show; retain its band photo and rescheduling notice. The supplied Facebook events URL returned “This content isn’t available right now”, so no Facebook-specific version was verified. No calendar data changed.
