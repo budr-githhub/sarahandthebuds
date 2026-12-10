@@ -37,3 +37,8 @@ The December 13 Midway library sing-along uses `public/images/events/midway-sant
 Songwriters Christmas on December 20 uses the original 1080 × 1080 poster from [Wildside’s official event page](https://www.wildsidewinery.com/event-details/songwriters-christmas-at-wildside-winery), stored at `public/images/events/wildside-songwriters-christmas.png`. Display the entire square, centered up to 420px wide, with no cropping or caption. Its printed Sunday, December 20, 2–5 PM agrees with the booking. The poster spells Mella B; retain Bud’s approved Mela B spelling in event text. The poster is venue artwork, not an Andrew Von Neida photograph.
 
 Balloon Glow check: the official [events page](https://www.wildsidewinery.com/wildside-events-1) and its graphic still show December 12. Do not use that outdated poster for the confirmed December 19 show; retain its band photo and rescheduling notice. The supplied Facebook events URL returned “This content isn’t available right now”, so no Facebook-specific version was verified. No calendar data changed.
+
+
+## December 10 — consistent show-image sizing
+
+All upcoming show images now share a centered square frame up to 480 × 480px, shrinking to the available card width on phones. Use `object-fit: contain` to preserve full photos, poster text and the Midway illustration’s original wide proportions inside the matching frames. This supersedes the earlier mixed side thumbnails, full-width library banner and 420px poster sizing. No captions or event data changes.
