@@ -109,3 +109,8 @@ PR #50 (`06faeb77fbe79201159fc26cb56c719593cbc0bb`) adds Bud’s supplied Santa 
 ## December 9 — Songwriters Christmas artwork published
 
 PR #52 (`59c17d34b67cd4d01aad5a0b8fd9240937a6bdf0`) adds the verified December 20 venue poster. Cloudflare succeeded; live Shows HTML and byte-identical PNG verified. Six-page build, 15-record validation and desktop/390px checks passed; complete square poster, no mobile overflow. Balloon Glow retains its band photo because the available official graphic still says December 12. Facebook events were inaccessible; official Wildside website used as the poster source. Calendar data unchanged.
+
+
+## December 10 — uniform show images published
+
+PR #54 (`141b2cc869e57ffc5e0dcf5af8cb4304cd0b79a3`) normalizes all five upcoming show images to responsive 480px square frames with contain. Cloudflare succeeded; live Shows HTML verified all five images and the new styling. Browser measurements matched at 480 × 480 desktop and 324 × 324 mobile with no horizontal overflow. Six-page build and calendar validation passed. Calendar data unchanged.
