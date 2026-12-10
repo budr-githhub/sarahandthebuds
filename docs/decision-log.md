@@ -340,3 +340,14 @@ PR #37 merged as `471680fd177c5faee7720031ab8ad2d00e467536` after Bud explicitly
 **Alternatives considered:** Editing the outdated Balloon Glow date was outside the conditional request. Cropping Songwriters artwork would lose event text.
 
 **Impact:** One venue poster displayed completely at 1:1; no calendar or other event changes. Source and access limitation recorded in the photo inventory.
+
+
+## December 10, 2026 — uniform show-image frames
+
+**Decision:** Normalize all show images to centered, responsive square frames up to 480px, preserving original proportions with contain.
+
+**Reason:** Bud requested matching picture sizes and allowed a modest increase for legibility.
+
+**Alternatives considered:** Cropping or stretching would lose poster text or distort the wide library illustration. Matched frames retain all content.
+
+**Impact:** One consistent layout for all upcoming images; archive and calendar content unchanged. Supersedes earlier mixed sizing.

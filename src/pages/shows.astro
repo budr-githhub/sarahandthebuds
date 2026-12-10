@@ -34,18 +34,14 @@ const photoFor = (e: EventItem) => e.venueId === "midway-library" && e.start ===
   alt: "Santa and his reindeer circling the Midway water tower",
   width: 2172,
   height: 724,
-  wide: true,
 } : e.venueId === "wildside" && e.start === "2026-12-20" ? {
   src: "/images/events/wildside-songwriters-christmas.png",
   alt: "Songwriters Christmas at Wildside Winery — Sunday, December 20, 2–5 PM; featuring Bud Ratliff and seven fellow songwriters",
   width: 1080,
   height: 1080,
-  wide: true,
-  poster: true,
 } : e.act === "full-band" ? {
   width: 600,
   height: 450,
-  wide: false,
   src: e.venueId === "georgetown-underground"
     ? "/images/music/sarah-and-the-buds-georgetown-underground-portrait.webp"
     : "/images/music/sarah-and-the-buds-performing-in-wine-barrel-room.webp",
@@ -170,13 +166,13 @@ const eventSchema = upcoming.map((e) => ({
         {
           upcoming.map((e) => (
             <li
-              class:list={["event-card", {"event-card--illustrated": photoFor(e), "event-card--wide-art": photoFor(e)?.wide}]}
+              class:list={["event-card", {"event-card--illustrated": photoFor(e)}]}
               data-event-end={effectiveEnd(e)}
               data-event-name={e.name}
             >
               {photoFor(e) && (
-                <img class:list={["event-photo", {"event-photo--poster": photoFor(e)?.poster}]} src={photoFor(e)!.src} alt={photoFor(e)!.alt}
-                  width={photoFor(e)!.width} height={photoFor(e)!.height} style={{aspectRatio: `${photoFor(e)!.width} / ${photoFor(e)!.height}`}} loading="lazy" decoding="async" />
+                <img class="event-photo" src={photoFor(e)!.src} alt={photoFor(e)!.alt}
+                  width={photoFor(e)!.width} height={photoFor(e)!.height} loading="lazy" decoding="async" />
               )}
               <div class="event-date">
                 <time datetime={toISOWithOffset(e.start, e.startTime ?? "00:00")}>
@@ -321,13 +317,10 @@ const eventSchema = upcoming.map((e) => ({
 <style>
   .event-list { list-style: none; padding: 0; margin: 0 0 var(--space-4); }
   .event-card { display: grid; grid-template-columns: minmax(150px, 1fr) 2fr; gap: var(--space-3); padding: var(--space-4); margin-block: var(--space-3); border: 1px solid var(--color-muted); border-radius: 8px; }
-  .event-card--illustrated { grid-template-columns: minmax(160px, 0.8fr) minmax(0, 1.6fr); gap: var(--space-2) var(--space-3); align-items: start; }
-  .event-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 25%; border-radius: 6px; grid-row: span 2; }
-  .event-card--illustrated .event-date, .event-card--illustrated .event-details { grid-column: 2; min-width: 0; }
-  .event-card--wide-art { grid-template-columns: minmax(150px, 1fr) 2fr; }
-  .event-card--wide-art .event-photo { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 3 / 1; object-fit: contain; }
-  .event-photo--poster { max-width: 420px; justify-self: center; }
-  .event-card--wide-art .event-date { grid-column: 1; }
+  .event-card--illustrated { gap: var(--space-3); align-items: start; }
+  .event-photo { display: block; width: min(100%, 480px); height: auto; aspect-ratio: 1; object-fit: contain; object-position: center; background: var(--color-bg, #111111); border-radius: 6px; grid-column: 1 / -1; justify-self: center; }
+  .event-card--illustrated .event-date { grid-column: 1; min-width: 0; }
+  .event-card--illustrated .event-details { grid-column: 2; min-width: 0; }
   /* Keep the archive compact, including cards moved there by the client clock. */
   .event-card--past .event-photo { display: none; }
   .event-card--past.event-card--illustrated { grid-template-columns: minmax(150px, 1fr) 2fr; }

@@ -135,3 +135,10 @@ Songwriters Christmas on December 20 uses the original 1080 × 1080 poster from 
 Balloon Glow check: the official [events page](https://www.wildsidewinery.com/wildside-events-1) and its graphic still show December 12. Do not use that outdated poster for the confirmed December 19 show; retain its band photo and rescheduling notice. The supplied Facebook events URL returned “This content isn’t available right now”, so no Facebook-specific version was verified. No calendar data changed.
 
 Owner: Codex. Branch: `feat/songwriters-christmas-art`; base `56a0868`. Six-page build and 15-record validation passed. Desktop/390px browser checks: poster loaded at 1080 × 1080, displayed at 420 × 420 / 324 × 324, contain, no mobile overflow. Published via PR #52 at `59c17d34b67cd4d01aad5a0b8fd9240937a6bdf0`. Cloudflare succeeded; live Shows HTML and byte-identical poster asset verified December 9, 2026.
+
+
+## December 10 — consistent show-image sizing
+
+All upcoming show images now share a centered square frame up to 480 × 480px, shrinking to the available card width on phones. Use `object-fit: contain` to preserve full photos, poster text and the Midway illustration’s original wide proportions inside the matching frames. This supersedes the earlier mixed side thumbnails, full-width library banner and 420px poster sizing. No captions or event data changes.
+
+Owner: Codex. Branch `style/uniform-show-images`, base `3e0ca9a`. Six-page build and 15-record calendar validation passed. Browser verified all five frames at 480 × 480 on desktop and 324 × 324 at 390px, contain and no mobile overflow. Publication pending.
