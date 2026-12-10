@@ -141,4 +141,4 @@ Owner: Codex. Branch: `feat/songwriters-christmas-art`; base `56a0868`. Six-page
 
 All upcoming show images now share a centered square frame up to 480 × 480px, shrinking to the available card width on phones. Use `object-fit: contain` to preserve full photos, poster text and the Midway illustration’s original wide proportions inside the matching frames. This supersedes the earlier mixed side thumbnails, full-width library banner and 420px poster sizing. No captions or event data changes.
 
-Owner: Codex. Branch `style/uniform-show-images`, base `3e0ca9a`. Six-page build and 15-record calendar validation passed. Browser verified all five frames at 480 × 480 on desktop and 324 × 324 at 390px, contain and no mobile overflow. Publication pending.
+Owner: Codex. Branch `style/uniform-show-images`, base `3e0ca9a`. Six-page build and 15-record calendar validation passed. Browser verified all five frames at 480 × 480 on desktop and 324 × 324 at 390px, contain and no mobile overflow. Published via PR #54 at `141b2cc869e57ffc5e0dcf5af8cb4304cd0b79a3`. Cloudflare succeeded; live HTML verified five images and the 480px contain styling on December 10.
